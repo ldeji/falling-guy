@@ -1,0 +1,290 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bitcount+Grid+Single+Ink:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Passion+One:wght@400;700;900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+#bluebox{
+    background-color: rgb(84, 155, 255);
+    padding: 10%;
+    
+    
+}
+.whitebox{
+    background-color: rgba(246, 250, 255, 0.849);
+    border-radius: 20px;
+    padding-top: 40%;
+    background-image: url(./image/fallingman.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    max-height: 99vh;
+    background-size: 28%;
+
+    
+}
+
+.header{
+    display:flex;
+    justify-content: space-between;
+    padding-bottom: 120px;
+}
+
+  /*  "BORDER" home about blogs pages contact */
+.header h5{
+    /*border: 2px red solid; */
+    text-decoration: none;
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+    position:absolute;
+    left: 15%;
+    top: 30%
+}
+ /*home about blogs pages contact */
+ .header h5 a{
+    color: black;
+    text-decoration: none;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    opacity: 80%;
+}
+     /* BORDER english sign im register */
+.language{
+    /*border: solid red 2px;*/
+    text-decoration: none;
+    width: 22%;
+    height: 7%;
+    display: flex;
+    justify-content:start;
+    gap: 25px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+    position: absolute;
+    right: 12%;
+    top: 24%
+}
+    /*SIGN IN BORDER*/
+.language kkk a{
+    border-bottom: 2px solid rgb(38, 0, 255);
+}
+   /*REGISTER BUTTON blue and white background*/
+.language kkkk{
+    /*border: #173bec solid 2px;*/
+    margin-bottom: 15px;
+    margin-top: 3px;
+    padding: 0.3rem 0.3rem;
+    background-color: white;
+    border-radius: 20px;
+    position: absolute;
+    right: 1.8rem;
+    top: 25%
+    
+
+}
+   /*REGISTER BUTTON FONT COLOR BLUE*/
+  .language button yy{
+    /*border: 2px solid green;*/
+    color: rgb(38, 0, 255);
+    font-family: "Roboto", sans-serif;
+  }
+
+    /* FOR SIGN IN BLUE COLOR and FONTS */
+.language a{
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    color: rgb(38, 0, 255);
+    font-family: "Roboto", sans-serif;
+}
+.language h6 select { 
+    border: none;
+}
+  /*SELECT DROP DOWN MENU*/
+.language h6 select{
+    /*border: solid 2px red;*/
+    background-color: transparent;
+    opacity: 80%;
+    margin-top: 2px;
+} 
+
+/* BUTTON REGISTER*/
+.language button{
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    padding-inline: 1rem;
+
+    
+}
+    /* "BORDER" sign it to recharge charge direct */
+.recharge {
+    /*border: 2px solid green;*/
+    padding-left: 69px;
+    width: 50%;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: 500;
+    font-size: 22px;  
+    position: absolute;
+    left: 12%;
+    top: 47%
+    
+
+}
+      /* BORDER no account? register here  */
+.register {
+    /*border: 2px solid yellow;*/
+    width: 30%;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    position:absolute;
+    left: 17.5%;
+    top: 70%
+   
+}
+
+.register h5 a{
+    font-weight: 800;
+    color:rgb(38, 0, 255);
+    font-family: "Roboto", sans-serif;
+    font-size: 10px;
+}
+
+      /*Ellipse*/
+.register mm{
+    /*border: 2px solid red;*/
+    width: 420px;
+    height: 420px;
+    display: flex;
+    position: absolute;
+}
+
+
+    
+
+/*BORDER my form*/
+.myform{
+    /*border: 2px red solid;*/
+    display: flex;
+    position: absolute;
+    top: 50%;
+    right: 6%;
+    padding-bottom: 0.9rem;
+    padding-right: 7%; 
+    padding-left: 5rem;
+}
+   /*email border*/
+.myform h3{
+    /* border: 2px solid rgb(226, 43, 192); */
+    width: 17rem;
+    display: flex;
+    justify-content: space-between;
+    background-color:  rgb(208, 228, 255);
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+    padding: 0.5rem;
+    border-radius: 7px;
+   
+    
+}
+    /*label for enter email and X */
+.myform h3 hh{
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 75%;
+}
+     /*labe for password*/
+.myform h4{
+    /* border: 2px solid rgb(255, 2, 2); */
+    width: 17rem;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    background-color: rgb(208, 228, 255);
+    padding-left: 0.7rem;
+    padding-right: 0.7rem;
+    padding: 0.3rem;
+    border-radius: 7px;
+}
+    /*label password - eyeclosed*/
+.myform h4 hhh{
+    border: none;
+}
+    /*recover password*/
+.myform h5{
+    /*border: 2px solid aqua;*/
+    font-family: "Roboto", sans-serif;
+    opacity: 25%;
+    font-size: 10px;
+    display: flex;
+    margin-top: 10px;
+    margin-left: 179px;
+   
+}
+   /* sign in*/
+.btn{
+    border: #4461f2 2px solid;
+    padding: 0.5rem 7.1rem;
+    margin-top: 15px;
+    background-color: rgb(1, 84, 249);
+    border-radius: 4px;
+}
+   /*button text color*/
+.btn hd{
+    color: white;
+}
+    /* continue to with*/
+.myform h6{
+    /*border: 2px solid lawngreen;*/
+    margin-top: 10px;  
+
+}
+.myform h6 b{
+   opacity: 25% 
+}
+.myform h6 b b1{
+     padding-left: 0.8rem;
+     padding-right: 0.8rem;
+}
+
+/* BORDER social icon*/
+.socialIcons{
+    /*border:rgb(1, 84, 249) solid 2px;*/
+    margin-right: 8px;
+    margin-top: 10px;
+    display: flex;
+
+    
+}
+
+.socialIcons dd{
+    border: solid 1px rgb(175, 175, 175);
+    margin-right: 40px;
+    border-radius: 5px;
+    padding: 0.5rem 1.2rem;
+    
+    
+}
+.socialIcons ddd{
+    border: solid 1px rgb(175, 175, 175);
+    border-radius: 5px;
+    padding: 0.5rem 1.2rem;
+    background-color: white;
+
+}
+.socialIcons dddd{
+    border: solid 1px rgb(175, 175, 175);
+    margin-left: 40px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem 1.2rem;
+}
